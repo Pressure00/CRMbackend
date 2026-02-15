@@ -1,0 +1,3 @@
+"""
+Зависимости FastAPI (dependency injection).
+"""
